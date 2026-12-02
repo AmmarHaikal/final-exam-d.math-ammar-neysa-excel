@@ -1,0 +1,6 @@
+streamlit>=1.50.0
+networkx
+matplotlib
+seaborn
+pandas
+numpy
